@@ -112,7 +112,7 @@ Effects are weighted — common effects fire more often than rare ones. 15% of p
 ### Setup
 
 ```bash
-git clone https://github.com/chaos-lab/chaos-lab.git
+git clone https://github.com/Dishti-ec/chaos-lab.git
 cd chaos-lab
 npm install
 ```
