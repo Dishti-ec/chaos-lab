@@ -1,0 +1,10 @@
+# CODEOWNERS
+#
+# Replace @Dishti-ec with the real GitHub username or team before
+# pushing. An invalid owner silently disables review enforcement.
+#
+# Format: <pattern> <owner> [<owner> ...]
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# Global owner — all files require review from this user/team.
+* @Dishti-ec

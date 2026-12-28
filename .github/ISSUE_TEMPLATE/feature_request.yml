@@ -1,0 +1,46 @@
+name: Feature Request
+description: Propose a new chaos effect or improvement.
+labels: ['enhancement', 'triage']
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for a new chaos effect or interaction? Describe it here.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to see?
+      description: A concise description of the proposed feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why is this valuable?
+      description: What problem does it solve or what does it add to the experience?
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: Proposed behaviour
+      description: How should it look and feel? Any technical notes?
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - New chaos effect
+        - Visual / UI improvement
+        - Performance
+        - Accessibility
+        - Developer tooling
+        - Other
+    validations:
+      required: true
